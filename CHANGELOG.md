@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Add regression coverage for the recovery grace transition after confirmed relay binding (#194).
+
 ### Fixed — unverified relay discovery
 
 - Do not auto-elect a native relay from HTTP(S) endpoint metadata or advertise
