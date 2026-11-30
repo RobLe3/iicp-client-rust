@@ -19,6 +19,12 @@ HTTP or another negotiated binding may then execute the selected task. See the
 public [protocol positioning](https://github.com/RobLe3/IICP/blob/main/standards/IICP_PROTOCOL_POSITIONING.md)
 and [adjacent-protocol comparison](https://github.com/RobLe3/IICP/blob/main/standards/PROTOCOL_COMPARISON_2026-08-15.md).
 
+## Engineering status
+
+The Rust consumer/provider SDK was one of six components in the [original PRE-1 integration campaign](https://github.com/RobLe3/iicp-qualification/blob/2741222c39e9b6574ac758287a52e662f47819d5/reports/FINAL-QUALIFICATION-SUMMARY.md). Its receipts apply to the frozen artifacts and assigned configurations, not to subsequent changes on this branch.
+
+Development source [refuses unverified public relay routes](https://github.com/RobLe3/iicp-client-rust/pull/193) and [tests recovery grace after confirmed relay binding](https://github.com/RobLe3/iicp-client-rust/pull/194). An advertised endpoint is not proof of a reachable relay. Before the freeze, [dispatch ticket recovery](https://github.com/RobLe3/iicp-client-rust/pull/177) limited retries to classified connection-establishment failures, not timeouts or HTTP responses. These checks do not establish the cause of every historical connection failure. The [Windows prepared-home correction](https://github.com/RobLe3/iicp-client-rust/pull/184) and [maintained dependency floors](https://github.com/RobLe3/iicp-client-rust/pull/192) address separate portability and dependency concerns. The corrected successor still needs candidate-bound regression and qualification evidence.
+
 ## Install
 
 ```bash
